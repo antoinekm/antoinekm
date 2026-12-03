@@ -37,10 +37,10 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 👷 Check out what I'm currently working on
 
-- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA and ASIA. (today)
 - [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters. (1 day ago)
-- [unicum-gg/wot.build](https://github.com/unicum-gg/wot.build) - Builds the World of Tanks mirrors (sources, GUI assets and minimaps) straight from the update CDN, with no game client installed. (5 days ago)
-- [wgmods-dev/wgmods.dev](https://github.com/wgmods-dev/wgmods.dev) - The comprehensive documentation hub for Wargaming games modding (6 days ago)
+- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (1 day ago)
+- [unicum-gg/wot.build](https://github.com/unicum-gg/wot.build) - Builds the World of Tanks mirrors (sources, GUI assets and minimaps) straight from the update CDN, with no game client installed. (6 days ago)
+- [wgmods-dev/wgmods.dev](https://github.com/wgmods-dev/wgmods.dev) - The comprehensive documentation hub for Wargaming games modding (1 week ago)
 - [leomaurodesenv/game-datasets](https://github.com/leomaurodesenv/game-datasets) - :video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games (1 month ago)
 - [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities. (1 month ago)
 - [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis) - A collaborative list of public APIs for developers (1 month ago)
@@ -50,29 +50,29 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 🔭 Latest releases I've contributed to
 
-- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.11.1](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.11.1), 1 day ago) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
-- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.14.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.14.0), 1 week ago) - Chrome DevTools for coding agents
+- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.12.0](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.12.0), 1 day ago) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.15.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.15.0), 1 day ago) - Chrome DevTools for coding agents
 - [tonightpass/tonightpass](https://github.com/tonightpass/tonightpass) ([@tonightpass/react@0.1.5](https://github.com/tonightpass/tonightpass/releases/tag/%40tonightpass/react%400.1.5), 1 month ago) - @tonightpass sdk and tools.
 - [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) ([v1.1.0](https://github.com/RitualDev-Lab/DevShelf/releases/tag/v1.1.0), 1 month ago) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities.
 
 #### 🔨 My recent Pull Requests
 
-- [🐛 fix a quota refusal being retried into the budget it says is spent](https://github.com/unicum-gg/unicum.gg/pull/25) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (today)
-- [🐛 fix the clan drain paying the retry ladder once per clan for a source that is out](https://github.com/unicum-gg/unicum.gg/pull/24) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 day ago)
-- [🐛 fix an ASCII apostrophe in the servers page copy](https://github.com/unicum-gg/unicum.gg/pull/23) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 day ago)
-- [✨ add china to the realms we serve](https://github.com/unicum-gg/unicum.gg/pull/22) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 day ago)
+- [🐛 fix a refused clan batch arriving as an answer rather than a failure](https://github.com/unicum-gg/unicum.gg/pull/27) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 day ago)
+- [🐛 fix the clan drain deleting a batch it never got an answer for](https://github.com/unicum-gg/unicum.gg/pull/26) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 day ago)
+- [🐛 fix a quota refusal being retried into the budget it says is spent](https://github.com/unicum-gg/unicum.gg/pull/25) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 day ago)
+- [🐛 fix the clan drain paying the retry ladder once per clan for a source that is out](https://github.com/unicum-gg/unicum.gg/pull/24) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
+- [🐛 fix an ASCII apostrophe in the servers page copy](https://github.com/unicum-gg/unicum.gg/pull/23) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
+- [✨ add china to the realms we serve](https://github.com/unicum-gg/unicum.gg/pull/22) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
 - [💚 fix the import check failing on the gitignored local settings](https://github.com/unicum-gg/unicum.gg-mod/pull/11) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 month ago)
 - [🐛 fix the master switch stopping the battle uploads](https://github.com/unicum-gg/unicum.gg-mod/pull/10) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 month ago)
 - [✨ add replace the battle-sharing box with one that hides the battle list](https://github.com/unicum-gg/unicum.gg-mod/pull/9) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 month ago)
 - [Add Unicum to Games &amp; Comics](https://github.com/public-api-lists/public-api-lists/pull/856) on [public-api-lists/public-api-lists](https://github.com/public-api-lists/public-api-lists) (1 month ago)
-- [Add Unicum API](https://github.com/public-apis/public-apis/pull/8352) on [public-apis/public-apis](https://github.com/public-apis/public-apis) (1 month ago)
-- [Add unicum.gg to API](https://github.com/leomaurodesenv/game-datasets/pull/55) on [leomaurodesenv/game-datasets](https://github.com/leomaurodesenv/game-datasets) (1 month ago)
 
 #### ⭐ Recent Stars
 
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) - VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages. (3 weeks ago)
-- [supercorp-ai/supergateway](https://github.com/supercorp-ai/supergateway) - Run MCP stdio servers over HTTP streamable, SSE and SSE over stdio. AI gateway. (4 weeks ago)
-- [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy) - A bridge between Streamable HTTP and stdio MCP transports (4 weeks ago)
+- [supercorp-ai/supergateway](https://github.com/supercorp-ai/supergateway) - Run MCP stdio servers over HTTP streamable, SSE and SSE over stdio. AI gateway. (1 month ago)
+- [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy) - A bridge between Streamable HTTP and stdio MCP transports (1 month ago)
 - [Battle-Conquest/battle-conquest-mod](https://github.com/Battle-Conquest/battle-conquest-mod) - World of Tanks client mod that reports your battles to Battle-Conquest (capture core derived from unicum.gg-mod, AGPL-3.0) (1 month ago)
 - [wot-tools-dev/WorldofTanks-Code](https://github.com/wot-tools-dev/WorldofTanks-Code) -  (1 month ago)
 - [IamIsPra/tinywebp](https://github.com/IamIsPra/tinywebp) - TinyWebP is a fast and privacy-friendly web app for converting images to WebP format. It runs entirely in the browser, ensuring secure and efficient conversions. (2 months ago)
