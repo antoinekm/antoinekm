@@ -39,6 +39,7 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 - [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters. (today)
 - [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (today)
+- [antoinekm/paradev-windows](https://github.com/antoinekm/paradev-windows) - Unofficial native Windows x64 build of Paradev Desktop. Patch series rebased on upstream, with automated releases. Not affiliated with, endorsed by, or supported by Superset Inc. (today)
 - [unicum-gg/wot.build](https://github.com/unicum-gg/wot.build) - Builds the World of Tanks mirrors (sources, GUI assets and minimaps) straight from the update CDN, with no game client installed. (1 week ago)
 - [wgmods-dev/wgmods.dev](https://github.com/wgmods-dev/wgmods.dev) - The comprehensive documentation hub for Wargaming games modding (1 week ago)
 - [leomaurodesenv/game-datasets](https://github.com/leomaurodesenv/game-datasets) - :video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games (1 month ago)
@@ -46,26 +47,25 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 - [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis) - A collaborative list of public APIs for developers (1 month ago)
 - [mcpmux/mcp-servers](https://github.com/mcpmux/mcp-servers) - Community MCP server definitions for McpMux (1 month ago)
 - [tonightpass/tonightpass](https://github.com/tonightpass/tonightpass) - @tonightpass sdk and tools. (1 month ago)
-- [onRuntime/onruntime](https://github.com/onRuntime/onruntime) -  (2 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.12.0](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.12.0), 2 days ago) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
-- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.15.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.15.0), 2 days ago) - Chrome DevTools for coding agents
+- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.12.0](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.12.0), 3 days ago) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.15.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.15.0), 3 days ago) - Chrome DevTools for coding agents
 - [tonightpass/tonightpass](https://github.com/tonightpass/tonightpass) ([@tonightpass/react@0.1.5](https://github.com/tonightpass/tonightpass/releases/tag/%40tonightpass/react%400.1.5), 1 month ago) - @tonightpass sdk and tools.
 - [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) ([v1.1.0](https://github.com/RitualDev-Lab/DevShelf/releases/tag/v1.1.0), 1 month ago) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities.
 
 #### 🔨 My recent Pull Requests
 
-- [✨ add the 30-day rating to the clan leaderboard](https://github.com/unicum-gg/unicum.gg/pull/30) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 day ago)
-- [✨ add a clan id space walk for the clans a realm does not list](https://github.com/unicum-gg/unicum.gg/pull/29) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 day ago)
-- [✨ add a capability for the background player sweep](https://github.com/unicum-gg/unicum.gg/pull/28) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 day ago)
-- [🐛 fix a refused clan batch arriving as an answer rather than a failure](https://github.com/unicum-gg/unicum.gg/pull/27) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
-- [🐛 fix the clan drain deleting a batch it never got an answer for](https://github.com/unicum-gg/unicum.gg/pull/26) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
-- [🐛 fix a quota refusal being retried into the budget it says is spent](https://github.com/unicum-gg/unicum.gg/pull/25) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
-- [🐛 fix the clan drain paying the retry ladder once per clan for a source that is out](https://github.com/unicum-gg/unicum.gg/pull/24) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (3 days ago)
-- [🐛 fix an ASCII apostrophe in the servers page copy](https://github.com/unicum-gg/unicum.gg/pull/23) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (3 days ago)
-- [✨ add china to the realms we serve](https://github.com/unicum-gg/unicum.gg/pull/22) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (3 days ago)
+- [✨ add the 30-day rating to the clan leaderboard](https://github.com/unicum-gg/unicum.gg/pull/30) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
+- [✨ add a clan id space walk for the clans a realm does not list](https://github.com/unicum-gg/unicum.gg/pull/29) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
+- [✨ add a capability for the background player sweep](https://github.com/unicum-gg/unicum.gg/pull/28) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
+- [🐛 fix a refused clan batch arriving as an answer rather than a failure](https://github.com/unicum-gg/unicum.gg/pull/27) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (3 days ago)
+- [🐛 fix the clan drain deleting a batch it never got an answer for](https://github.com/unicum-gg/unicum.gg/pull/26) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (3 days ago)
+- [🐛 fix a quota refusal being retried into the budget it says is spent](https://github.com/unicum-gg/unicum.gg/pull/25) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (3 days ago)
+- [🐛 fix the clan drain paying the retry ladder once per clan for a source that is out](https://github.com/unicum-gg/unicum.gg/pull/24) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (4 days ago)
+- [🐛 fix an ASCII apostrophe in the servers page copy](https://github.com/unicum-gg/unicum.gg/pull/23) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (4 days ago)
+- [✨ add china to the realms we serve](https://github.com/unicum-gg/unicum.gg/pull/22) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (4 days ago)
 - [💚 fix the import check failing on the gitignored local settings](https://github.com/unicum-gg/unicum.gg-mod/pull/11) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 month ago)
 
 #### ⭐ Recent Stars
