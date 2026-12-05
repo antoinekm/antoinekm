@@ -57,6 +57,9 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 🔨 My recent Pull Requests
 
+- [chore: pin line endings to LF with a .gitattributes](https://github.com/ParadevAI/Paradev/pull/10537) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (today)
+- [fix(host-service): bound a wedged git child on Windows](https://github.com/ParadevAI/Paradev/pull/10536) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (today)
+- [fix(desktop): dereference symlinks when materializing native modules](https://github.com/ParadevAI/Paradev/pull/10535) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (today)
 - [✨ add the 30-day rating to the clan leaderboard](https://github.com/unicum-gg/unicum.gg/pull/30) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
 - [✨ add a clan id space walk for the clans a realm does not list](https://github.com/unicum-gg/unicum.gg/pull/29) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
 - [✨ add a capability for the background player sweep](https://github.com/unicum-gg/unicum.gg/pull/28) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
@@ -64,9 +67,6 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 - [🐛 fix the clan drain deleting a batch it never got an answer for](https://github.com/unicum-gg/unicum.gg/pull/26) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (3 days ago)
 - [🐛 fix a quota refusal being retried into the budget it says is spent](https://github.com/unicum-gg/unicum.gg/pull/25) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (3 days ago)
 - [🐛 fix the clan drain paying the retry ladder once per clan for a source that is out](https://github.com/unicum-gg/unicum.gg/pull/24) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (4 days ago)
-- [🐛 fix an ASCII apostrophe in the servers page copy](https://github.com/unicum-gg/unicum.gg/pull/23) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (4 days ago)
-- [✨ add china to the realms we serve](https://github.com/unicum-gg/unicum.gg/pull/22) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (4 days ago)
-- [💚 fix the import check failing on the gitignored local settings](https://github.com/unicum-gg/unicum.gg-mod/pull/11) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 month ago)
 
 #### ⭐ Recent Stars
 
