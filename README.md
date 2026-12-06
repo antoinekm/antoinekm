@@ -37,9 +37,9 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 👷 Check out what I'm currently working on
 
-- [antoinekm/paradev-windows](https://github.com/antoinekm/paradev-windows) - Unofficial native Windows x64 build of Paradev Desktop. Patch series rebased on upstream, with automated releases. Not affiliated with, endorsed by, or supported by Superset Inc. (today)
 - [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters. (today)
-- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (today)
+- [antoinekm/paradev-windows](https://github.com/antoinekm/paradev-windows) - Unofficial native Windows x64 build of Paradev Desktop. Patch series rebased on upstream, with automated releases. Not affiliated with, endorsed by, or supported by Superset Inc. (1 day ago)
+- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (1 day ago)
 - [unicum-gg/wot.build](https://github.com/unicum-gg/wot.build) - Builds the World of Tanks mirrors (sources, GUI assets and minimaps) straight from the update CDN, with no game client installed. (1 week ago)
 - [wgmods-dev/wgmods.dev](https://github.com/wgmods-dev/wgmods.dev) - The comprehensive documentation hub for Wargaming games modding (1 week ago)
 - [leomaurodesenv/game-datasets](https://github.com/leomaurodesenv/game-datasets) - :video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games (1 month ago)
@@ -50,23 +50,23 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 🔭 Latest releases I've contributed to
 
-- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.12.0](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.12.0), 3 days ago) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
-- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.15.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.15.0), 3 days ago) - Chrome DevTools for coding agents
+- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.12.0](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.12.0), 4 days ago) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.15.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.15.0), 4 days ago) - Chrome DevTools for coding agents
 - [tonightpass/tonightpass](https://github.com/tonightpass/tonightpass) ([@tonightpass/react@0.1.5](https://github.com/tonightpass/tonightpass/releases/tag/%40tonightpass/react%400.1.5), 1 month ago) - @tonightpass sdk and tools.
 - [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) ([v1.1.0](https://github.com/RitualDev-Lab/DevShelf/releases/tag/v1.1.0), 1 month ago) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities.
 
 #### 🔨 My recent Pull Requests
 
-- [perf(agent-setup): read a hook field without forking four processes](https://github.com/ParadevAI/Paradev/pull/10542) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (today)
-- [fix(host-service): quote an agent launch for cmd, not only for a POSIX shell](https://github.com/ParadevAI/Paradev/pull/10541) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (today)
-- [fix(host-service): let a terminal decide its colours, not the shell that launched the app](https://github.com/ParadevAI/Paradev/pull/10540) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (today)
-- [fix(cli-framework): read a command&#39;s path from either path separator](https://github.com/ParadevAI/Paradev/pull/10539) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (today)
-- [chore: pin line endings to LF with a .gitattributes](https://github.com/ParadevAI/Paradev/pull/10537) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (today)
-- [fix(host-service): bound a wedged git child on Windows](https://github.com/ParadevAI/Paradev/pull/10536) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (today)
-- [fix(desktop): dereference symlinks when materializing native modules](https://github.com/ParadevAI/Paradev/pull/10535) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (today)
-- [✨ add the 30-day rating to the clan leaderboard](https://github.com/unicum-gg/unicum.gg/pull/30) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
-- [✨ add a clan id space walk for the clans a realm does not list](https://github.com/unicum-gg/unicum.gg/pull/29) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
-- [✨ add a capability for the background player sweep](https://github.com/unicum-gg/unicum.gg/pull/28) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 days ago)
+- [perf(agent-setup): read a hook field without forking four processes](https://github.com/ParadevAI/Paradev/pull/10542) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 day ago)
+- [fix(host-service): quote an agent launch for cmd, not only for a POSIX shell](https://github.com/ParadevAI/Paradev/pull/10541) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 day ago)
+- [fix(host-service): let a terminal decide its colours, not the shell that launched the app](https://github.com/ParadevAI/Paradev/pull/10540) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 day ago)
+- [fix(cli-framework): read a command&#39;s path from either path separator](https://github.com/ParadevAI/Paradev/pull/10539) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 day ago)
+- [chore: pin line endings to LF with a .gitattributes](https://github.com/ParadevAI/Paradev/pull/10537) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 day ago)
+- [fix(host-service): bound a wedged git child on Windows](https://github.com/ParadevAI/Paradev/pull/10536) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 day ago)
+- [fix(desktop): dereference symlinks when materializing native modules](https://github.com/ParadevAI/Paradev/pull/10535) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 day ago)
+- [✨ add the 30-day rating to the clan leaderboard](https://github.com/unicum-gg/unicum.gg/pull/30) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (3 days ago)
+- [✨ add a clan id space walk for the clans a realm does not list](https://github.com/unicum-gg/unicum.gg/pull/29) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (3 days ago)
+- [✨ add a capability for the background player sweep](https://github.com/unicum-gg/unicum.gg/pull/28) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (3 days ago)
 
 #### ⭐ Recent Stars
 
