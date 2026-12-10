@@ -38,10 +38,10 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 #### 👷 Check out what I'm currently working on
 
 - [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters. (today)
-- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (today)
-- [antoinekm/paradev-windows](https://github.com/antoinekm/paradev-windows) - Unofficial native Windows x64 build of Paradev Desktop. Patch series rebased on upstream, with automated releases. Not affiliated with, endorsed by, or supported by Superset Inc. (3 days ago)
+- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (1 day ago)
+- [antoinekm/paradev-windows](https://github.com/antoinekm/paradev-windows) - Unofficial native Windows x64 build of Paradev Desktop. Patch series rebased on upstream, with automated releases. Not affiliated with, endorsed by, or supported by Superset Inc. (4 days ago)
 - [unicum-gg/wot.build](https://github.com/unicum-gg/wot.build) - Builds the World of Tanks mirrors (sources, GUI assets and minimaps) straight from the update CDN, with no game client installed. (1 week ago)
-- [wgmods-dev/wgmods.dev](https://github.com/wgmods-dev/wgmods.dev) - The comprehensive documentation hub for Wargaming games modding (1 week ago)
+- [wgmods-dev/wgmods.dev](https://github.com/wgmods-dev/wgmods.dev) - The comprehensive documentation hub for Wargaming games modding (2 weeks ago)
 - [leomaurodesenv/game-datasets](https://github.com/leomaurodesenv/game-datasets) - :video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games (1 month ago)
 - [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities. (1 month ago)
 - [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis) - A collaborative list of public APIs for developers (1 month ago)
@@ -50,27 +50,27 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 🔭 Latest releases I've contributed to
 
-- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.16.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.16.0), today) - Chrome DevTools for coding agents
-- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.13.0](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.13.0), today) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
-- [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) ([v1.1.5](https://github.com/RitualDev-Lab/DevShelf/releases/tag/v1.1.5), 1 day ago) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities.
+- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.14.2](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.14.2), today) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.16.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.16.0), 1 day ago) - Chrome DevTools for coding agents
+- [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) ([v1.1.5](https://github.com/RitualDev-Lab/DevShelf/releases/tag/v1.1.5), 2 days ago) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities.
 - [tonightpass/tonightpass](https://github.com/tonightpass/tonightpass) ([@tonightpass/react@0.1.5](https://github.com/tonightpass/tonightpass/releases/tag/%40tonightpass/react%400.1.5), 1 month ago) - @tonightpass sdk and tools.
 
 #### 🔨 My recent Pull Requests
 
-- [✨ add tank ratings cast from the game, in the garage and after the battle](https://github.com/unicum-gg/unicum.gg-mod/pull/21) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (3 days ago)
-- [✨ add the endpoints the mod needs to cast a tank rating](https://github.com/unicum-gg/unicum.gg/pull/31) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (3 days ago)
-- [perf(agent-setup): read a hook field without forking four processes](https://github.com/ParadevAI/Paradev/pull/10542) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (4 days ago)
-- [fix(host-service): write a Windows agent launch in PowerShell, not cmd](https://github.com/ParadevAI/Paradev/pull/10541) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (4 days ago)
-- [fix(host-service): let a terminal decide its colours, not the shell that launched the app](https://github.com/ParadevAI/Paradev/pull/10540) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (4 days ago)
-- [fix(cli-framework): read a command&#39;s path from either path separator](https://github.com/ParadevAI/Paradev/pull/10539) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (4 days ago)
-- [chore: pin line endings to LF with a .gitattributes](https://github.com/ParadevAI/Paradev/pull/10537) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (4 days ago)
-- [fix(host-service): bound a wedged git child on Windows](https://github.com/ParadevAI/Paradev/pull/10536) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (4 days ago)
-- [fix(desktop): dereference symlinks when materializing native modules](https://github.com/ParadevAI/Paradev/pull/10535) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (4 days ago)
-- [✨ add the 30-day rating to the clan leaderboard](https://github.com/unicum-gg/unicum.gg/pull/30) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (6 days ago)
+- [✨ add tank ratings cast from the game, in the garage and after the battle](https://github.com/unicum-gg/unicum.gg-mod/pull/21) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (4 days ago)
+- [✨ add the endpoints the mod needs to cast a tank rating](https://github.com/unicum-gg/unicum.gg/pull/31) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (4 days ago)
+- [perf(agent-setup): read a hook field without forking four processes](https://github.com/ParadevAI/Paradev/pull/10542) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (5 days ago)
+- [fix(host-service): write a Windows agent launch in PowerShell, not cmd](https://github.com/ParadevAI/Paradev/pull/10541) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (5 days ago)
+- [fix(host-service): let a terminal decide its colours, not the shell that launched the app](https://github.com/ParadevAI/Paradev/pull/10540) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (5 days ago)
+- [fix(cli-framework): read a command&#39;s path from either path separator](https://github.com/ParadevAI/Paradev/pull/10539) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (5 days ago)
+- [chore: pin line endings to LF with a .gitattributes](https://github.com/ParadevAI/Paradev/pull/10537) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (5 days ago)
+- [fix(host-service): bound a wedged git child on Windows](https://github.com/ParadevAI/Paradev/pull/10536) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (5 days ago)
+- [fix(desktop): dereference symlinks when materializing native modules](https://github.com/ParadevAI/Paradev/pull/10535) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (5 days ago)
+- [✨ add the 30-day rating to the clan leaderboard](https://github.com/unicum-gg/unicum.gg/pull/30) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 week ago)
 
 #### ⭐ Recent Stars
 
-- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) - VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages. (4 weeks ago)
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) - VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages. (1 month ago)
 - [supercorp-ai/supergateway](https://github.com/supercorp-ai/supergateway) - Run MCP stdio servers over HTTP streamable, SSE and SSE over stdio. AI gateway. (1 month ago)
 - [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy) - A bridge between Streamable HTTP and stdio MCP transports (1 month ago)
 - [Battle-Conquest/battle-conquest-mod](https://github.com/Battle-Conquest/battle-conquest-mod) - World of Tanks client mod that reports your battles to Battle-Conquest (capture core derived from unicum.gg-mod, AGPL-3.0) (1 month ago)
