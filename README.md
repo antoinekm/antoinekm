@@ -37,10 +37,10 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 👷 Check out what I'm currently working on
 
-- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters. (today)
 - [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (today)
-- [unicum-gg/wot.build](https://github.com/unicum-gg/wot.build) - Builds the World of Tanks mirrors (sources, GUI assets and minimaps) straight from the update CDN, with no game client installed. (today)
-- [antoinekm/paradev-windows](https://github.com/antoinekm/paradev-windows) - Unofficial native Windows x64 build of Paradev Desktop. Patch series rebased on upstream, with automated releases. Not affiliated with, endorsed by, or supported by Superset Inc. (6 days ago)
+- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters. (1 day ago)
+- [unicum-gg/wot.build](https://github.com/unicum-gg/wot.build) - Builds the World of Tanks mirrors (sources, GUI assets and minimaps) straight from the update CDN, with no game client installed. (1 day ago)
+- [antoinekm/paradev-windows](https://github.com/antoinekm/paradev-windows) - Unofficial native Windows x64 build of Paradev Desktop. Patch series rebased on upstream, with automated releases. Not affiliated with, endorsed by, or supported by Superset Inc. (1 week ago)
 - [wgmods-dev/wgmods.dev](https://github.com/wgmods-dev/wgmods.dev) - The comprehensive documentation hub for Wargaming games modding (2 weeks ago)
 - [leomaurodesenv/game-datasets](https://github.com/leomaurodesenv/game-datasets) - :video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games (1 month ago)
 - [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities. (1 month ago)
@@ -50,15 +50,15 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 🔭 Latest releases I've contributed to
 
-- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.14.7](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.14.7), today) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
-- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.16.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.16.0), 3 days ago) - Chrome DevTools for coding agents
-- [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) ([v1.1.5](https://github.com/RitualDev-Lab/DevShelf/releases/tag/v1.1.5), 4 days ago) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities.
+- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.14.7](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.14.7), 1 day ago) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.16.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.16.0), 4 days ago) - Chrome DevTools for coding agents
+- [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) ([v1.1.5](https://github.com/RitualDev-Lab/DevShelf/releases/tag/v1.1.5), 5 days ago) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities.
 - [tonightpass/tonightpass](https://github.com/tonightpass/tonightpass) ([@tonightpass/react@0.1.5](https://github.com/tonightpass/tonightpass/releases/tag/%40tonightpass/react%400.1.5), 2 months ago) - @tonightpass sdk and tools.
 
 #### 🔨 My recent Pull Requests
 
-- [✨ add tank ratings cast from the game, in the garage and after the battle](https://github.com/unicum-gg/unicum.gg-mod/pull/21) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (6 days ago)
-- [✨ add the endpoints the mod needs to cast a tank rating](https://github.com/unicum-gg/unicum.gg/pull/31) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (6 days ago)
+- [✨ add tank ratings cast from the game, in the garage and after the battle](https://github.com/unicum-gg/unicum.gg-mod/pull/21) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 week ago)
+- [✨ add the endpoints the mod needs to cast a tank rating](https://github.com/unicum-gg/unicum.gg/pull/31) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 week ago)
 - [perf(agent-setup): read a hook field without forking four processes](https://github.com/ParadevAI/Paradev/pull/10542) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 week ago)
 - [fix(host-service): write a Windows agent launch in PowerShell, not cmd](https://github.com/ParadevAI/Paradev/pull/10541) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 week ago)
 - [fix(host-service): let a terminal decide its colours, not the shell that launched the app](https://github.com/ParadevAI/Paradev/pull/10540) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 week ago)
