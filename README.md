@@ -57,6 +57,7 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 🔨 My recent Pull Requests
 
+- [🐛 fix stop opening the Discord on every click after linking](https://github.com/unicum-gg/unicum.gg-mod/pull/34) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
 - [⚡️ fix the frame rate loss in battle](https://github.com/unicum-gg/unicum.gg-mod/pull/33) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
 - [🐛 fix the five ways per-page publishing could lose a release](https://github.com/unicum-gg/unicum.gg/pull/34) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (4 days ago)
 - [✨ add publishing every hub page, not just the pack](https://github.com/unicum-gg/unicum.gg/pull/33) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (4 days ago)
@@ -66,7 +67,6 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 - [fix(host-service): write a Windows agent launch in PowerShell, not cmd](https://github.com/ParadevAI/Paradev/pull/10541) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 week ago)
 - [fix(host-service): let a terminal decide its colours, not the shell that launched the app](https://github.com/ParadevAI/Paradev/pull/10540) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 week ago)
 - [fix(cli-framework): read a command&#39;s path from either path separator](https://github.com/ParadevAI/Paradev/pull/10539) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 week ago)
-- [chore: pin line endings to LF with a .gitattributes](https://github.com/ParadevAI/Paradev/pull/10537) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (1 week ago)
 
 #### ⭐ Recent Stars
 
