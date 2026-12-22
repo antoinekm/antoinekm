@@ -37,29 +37,29 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 👷 Check out what I'm currently working on
 
-- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (today)
-- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters. (today)
+- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (1 day ago)
+- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters. (1 day ago)
 - [unicum-gg/wot.build](https://github.com/unicum-gg/wot.build) - Builds the World of Tanks mirrors (sources, GUI assets and minimaps) straight from the update CDN, with no game client installed. (1 week ago)
 - [antoinekm/paradev-windows](https://github.com/antoinekm/paradev-windows) - Unofficial native Windows x64 build of Paradev Desktop. Patch series rebased on upstream, with automated releases. Not affiliated with, endorsed by, or supported by Superset Inc. (2 weeks ago)
 - [wgmods-dev/wgmods.dev](https://github.com/wgmods-dev/wgmods.dev) - The comprehensive documentation hub for Wargaming games modding (3 weeks ago)
 - [leomaurodesenv/game-datasets](https://github.com/leomaurodesenv/game-datasets) - :video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games (1 month ago)
 - [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities. (1 month ago)
-- [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis) - A collaborative list of public APIs for developers (1 month ago)
+- [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis) - A collaborative list of public APIs for developers (2 months ago)
 - [mcpmux/mcp-servers](https://github.com/mcpmux/mcp-servers) - Community MCP server definitions for McpMux (2 months ago)
 - [tonightpass/tonightpass](https://github.com/tonightpass/tonightpass) - @tonightpass sdk and tools. (2 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.16.0](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.16.0), today) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
-- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.17.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.17.0), 4 days ago) - Chrome DevTools for coding agents
+- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.16.0](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.16.0), 1 day ago) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.17.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.17.0), 5 days ago) - Chrome DevTools for coding agents
 - [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) ([v1.1.6](https://github.com/RitualDev-Lab/DevShelf/releases/tag/v1.1.6), 1 week ago) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities.
 - [tonightpass/tonightpass](https://github.com/tonightpass/tonightpass) ([@tonightpass/react@0.1.5](https://github.com/tonightpass/tonightpass/releases/tag/%40tonightpass/react%400.1.5), 2 months ago) - @tonightpass sdk and tools.
 
 #### 🔨 My recent Pull Requests
 
-- [Keep the build a vehicle was last set up with when it is stripped](https://github.com/unicum-gg/unicum.gg-mod/pull/36) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
-- [🐛 fix stop opening the Discord on every click after linking](https://github.com/unicum-gg/unicum.gg-mod/pull/34) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (3 days ago)
-- [⚡️ fix the frame rate loss in battle, and what a row says when it has no figure](https://github.com/unicum-gg/unicum.gg-mod/pull/33) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (3 days ago)
+- [Keep the build a vehicle was last set up with when it is stripped](https://github.com/unicum-gg/unicum.gg-mod/pull/36) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
+- [🐛 fix stop opening the Discord on every click after linking](https://github.com/unicum-gg/unicum.gg-mod/pull/34) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (4 days ago)
+- [⚡️ fix the frame rate loss in battle, and what a row says when it has no figure](https://github.com/unicum-gg/unicum.gg-mod/pull/33) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (4 days ago)
 - [🐛 fix the five ways per-page publishing could lose a release](https://github.com/unicum-gg/unicum.gg/pull/34) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 week ago)
 - [✨ add publishing every hub page, not just the pack](https://github.com/unicum-gg/unicum.gg/pull/33) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 week ago)
 - [✨ add tank ratings cast from the game, in the garage and after the battle](https://github.com/unicum-gg/unicum.gg-mod/pull/21) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 weeks ago)
