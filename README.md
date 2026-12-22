@@ -37,8 +37,8 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 👷 Check out what I'm currently working on
 
+- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (today)
 - [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters. (today)
-- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (1 day ago)
 - [unicum-gg/wot.build](https://github.com/unicum-gg/wot.build) - Builds the World of Tanks mirrors (sources, GUI assets and minimaps) straight from the update CDN, with no game client installed. (1 week ago)
 - [antoinekm/paradev-windows](https://github.com/antoinekm/paradev-windows) - Unofficial native Windows x64 build of Paradev Desktop. Patch series rebased on upstream, with automated releases. Not affiliated with, endorsed by, or supported by Superset Inc. (2 weeks ago)
 - [wgmods-dev/wgmods.dev](https://github.com/wgmods-dev/wgmods.dev) - The comprehensive documentation hub for Wargaming games modding (3 weeks ago)
@@ -57,6 +57,8 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 🔨 My recent Pull Requests
 
+- [🔒️ fix the wgmods 0.16.1 moderation holds (realm-gated link, replay queue, listings)](https://github.com/unicum-gg/unicum.gg-mod/pull/42) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
+- [🐛 fix players-panel top rows ignoring right-click (image in name shrank the hit area)](https://github.com/unicum-gg/unicum.gg-mod/pull/41) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
 - [Scrub credentials from our own logs, not only the browser&#39;s](https://github.com/unicum-gg/unicum.gg-mod/pull/39) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
 - [Keep the sign-in token out of game.log on every path](https://github.com/unicum-gg/unicum.gg-mod/pull/37) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
 - [Keep the build a vehicle was last set up with when it is stripped](https://github.com/unicum-gg/unicum.gg-mod/pull/36) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
@@ -65,8 +67,6 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 - [🐛 fix the five ways per-page publishing could lose a release](https://github.com/unicum-gg/unicum.gg/pull/34) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 week ago)
 - [✨ add publishing every hub page, not just the pack](https://github.com/unicum-gg/unicum.gg/pull/33) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (1 week ago)
 - [✨ add tank ratings cast from the game, in the garage and after the battle](https://github.com/unicum-gg/unicum.gg-mod/pull/21) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 weeks ago)
-- [✨ add the endpoints the mod needs to cast a tank rating](https://github.com/unicum-gg/unicum.gg/pull/31) on [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) (2 weeks ago)
-- [perf(agent-setup): read a hook field without forking four processes](https://github.com/ParadevAI/Paradev/pull/10542) on [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) (2 weeks ago)
 
 #### ⭐ Recent Stars
 
