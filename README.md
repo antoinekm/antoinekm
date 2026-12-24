@@ -57,6 +57,7 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 🔨 My recent Pull Requests
 
+- [🍱 add statistics gallery with players-panel and names-above shots](https://github.com/unicum-gg/unicum.gg-mod/pull/53) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
 - [🐛 fix keep the replay opt-out and backoff per account on every path](https://github.com/unicum-gg/unicum.gg-mod/pull/52) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
 - [CodeRabbit review: correctifs mergés sans relecture (#46, #48, #49)](https://github.com/unicum-gg/unicum.gg-mod/pull/51) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
 - [🔖 release 0.16.4](https://github.com/unicum-gg/unicum.gg-mod/pull/50) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
@@ -66,7 +67,6 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 - [🐛 fix scope the replay sharing-off cleanup to the account that set it](https://github.com/unicum-gg/unicum.gg-mod/pull/46) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
 - [🐛 fix use the wgmods comment content field, not text](https://github.com/unicum-gg/unicum.gg-mod/pull/44) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
 - [🐛 fix the battle Twitch window covering the players panel&#39;s top rows](https://github.com/unicum-gg/unicum.gg-mod/pull/43) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
-- [🔒️ fix the wgmods 0.16.1 moderation holds (realm-gated link, replay queue, listings)](https://github.com/unicum-gg/unicum.gg-mod/pull/42) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
 
 #### ⭐ Recent Stars
 
