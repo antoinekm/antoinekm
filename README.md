@@ -57,6 +57,7 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 🔨 My recent Pull Requests
 
+- [🌐 add the discord russian hub listing](https://github.com/unicum-gg/unicum.gg-mod/pull/61) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
 - [💬 add a replay-chat disclosure to the account link screen](https://github.com/unicum-gg/unicum.gg-mod/pull/60) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
 - [♻️ refactor let mods self-register, so adding one touches no seam](https://github.com/unicum-gg/unicum.gg-mod/pull/58) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
 - [📝 add a release runbook and a russian-listing reminder](https://github.com/unicum-gg/unicum.gg-mod/pull/57) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
@@ -66,7 +67,6 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 - [🐛 fix keep the replay opt-out and backoff per account on every path](https://github.com/unicum-gg/unicum.gg-mod/pull/52) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
 - [CodeRabbit review: correctifs mergés sans relecture (#46, #48, #49)](https://github.com/unicum-gg/unicum.gg-mod/pull/51) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
 - [🔖 release 0.16.4](https://github.com/unicum-gg/unicum.gg-mod/pull/50) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
-- [🐛 fix scope the closed-archive replay cleanup and its pause to the owning account](https://github.com/unicum-gg/unicum.gg-mod/pull/49) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
 
 #### ⭐ Recent Stars
 
