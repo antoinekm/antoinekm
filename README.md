@@ -50,13 +50,14 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 🔭 Latest releases I've contributed to
 
-- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.18.0](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.18.0), today) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
+- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.19.0](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.19.0), today) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.17.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.17.0), 1 week ago) - Chrome DevTools for coding agents
 - [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) ([v1.1.6](https://github.com/RitualDev-Lab/DevShelf/releases/tag/v1.1.6), 1 week ago) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities.
 - [tonightpass/tonightpass](https://github.com/tonightpass/tonightpass) ([@tonightpass/react@0.1.5](https://github.com/tonightpass/tonightpass/releases/tag/%40tonightpass/react%400.1.5), 2 months ago) - @tonightpass sdk and tools.
 
 #### 🔨 My recent Pull Requests
 
+- [📝 update the hub listings to opt-in](https://github.com/unicum-gg/unicum.gg-mod/pull/64) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
 - [✨ add the sharing opt-in so nothing uploads until the player turns it on](https://github.com/unicum-gg/unicum.gg-mod/pull/62) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
 - [🌐 add the discord russian hub listing](https://github.com/unicum-gg/unicum.gg-mod/pull/61) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
 - [💬 add a replay-chat disclosure to the account link screen](https://github.com/unicum-gg/unicum.gg-mod/pull/60) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
@@ -66,7 +67,6 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 - [✨ add a discord rich presence mod](https://github.com/unicum-gg/unicum.gg-mod/pull/54) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
 - [🍱 add statistics gallery with players-panel and names-above shots](https://github.com/unicum-gg/unicum.gg-mod/pull/53) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
 - [🐛 fix keep the replay opt-out and backoff per account on every path](https://github.com/unicum-gg/unicum.gg-mod/pull/52) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (3 days ago)
-- [CodeRabbit review: correctifs mergés sans relecture (#46, #48, #49)](https://github.com/unicum-gg/unicum.gg-mod/pull/51) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (3 days ago)
 
 #### ⭐ Recent Stars
 
