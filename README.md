@@ -37,8 +37,8 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 👷 Check out what I'm currently working on
 
-- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (today)
-- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters. (today)
+- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (1 day ago)
+- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters. (1 day ago)
 - [unicum-gg/wot.build](https://github.com/unicum-gg/wot.build) - Builds the World of Tanks mirrors (sources, GUI assets and minimaps) straight from the update CDN, with no game client installed. (2 weeks ago)
 - [antoinekm/paradev-windows](https://github.com/antoinekm/paradev-windows) - Unofficial native Windows x64 build of Paradev Desktop. Patch series rebased on upstream, with automated releases. Not affiliated with, endorsed by, or supported by Superset Inc. (3 weeks ago)
 - [wgmods-dev/wgmods.dev](https://github.com/wgmods-dev/wgmods.dev) - The comprehensive documentation hub for Wargaming games modding (1 month ago)
@@ -50,23 +50,23 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 🔭 Latest releases I've contributed to
 
-- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.21.1](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.21.1), today) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
+- [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) ([v0.21.3](https://github.com/unicum-gg/unicum.gg-mod/releases/tag/v0.21.3), 1 day ago) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters.
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ([chrome-devtools-mcp-v1.17.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.17.0), 1 week ago) - Chrome DevTools for coding agents
-- [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) ([v1.1.6](https://github.com/RitualDev-Lab/DevShelf/releases/tag/v1.1.6), 1 week ago) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities.
+- [RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf) ([v1.1.6](https://github.com/RitualDev-Lab/DevShelf/releases/tag/v1.1.6), 2 weeks ago) - The premier curated developer directory and resource catalog for developer tools, AI productivity APIs, open-source libraries, and SaaS utilities.
 - [tonightpass/tonightpass](https://github.com/tonightpass/tonightpass) ([@tonightpass/react@0.1.5](https://github.com/tonightpass/tonightpass/releases/tag/%40tonightpass/react%400.1.5), 2 months ago) - @tonightpass sdk and tools.
 
 #### 🔨 My recent Pull Requests
 
-- [🩹 fix point the profile link at the linked account, not the live nickname](https://github.com/unicum-gg/unicum.gg-mod/pull/69) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
-- [✨ add a link-without-sharing choice and site links to the account link screen](https://github.com/unicum-gg/unicum.gg-mod/pull/67) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
-- [Rework the account link into a one-click session flow](https://github.com/unicum-gg/unicum.gg-mod/pull/66) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
-- [📝 update the hub listings to opt-in](https://github.com/unicum-gg/unicum.gg-mod/pull/64) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
-- [✨ add the sharing opt-in so nothing uploads until the player turns it on](https://github.com/unicum-gg/unicum.gg-mod/pull/62) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
-- [🌐 add the discord russian hub listing](https://github.com/unicum-gg/unicum.gg-mod/pull/61) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
-- [💬 add a replay-chat disclosure to the account link screen](https://github.com/unicum-gg/unicum.gg-mod/pull/60) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
-- [♻️ refactor let mods self-register, so adding one touches no seam](https://github.com/unicum-gg/unicum.gg-mod/pull/58) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
-- [📝 add a release runbook and a russian-listing reminder](https://github.com/unicum-gg/unicum.gg-mod/pull/57) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
-- [🚧 fix hold the account selector in development and release discord presence](https://github.com/unicum-gg/unicum.gg-mod/pull/56) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
+- [🐛 fix say signing in at the login screen, not loading into battle](https://github.com/unicum-gg/unicum.gg-mod/pull/73) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
+- [🐛 fix hold a link&#39;s sign-in token to the request that asked for it](https://github.com/unicum-gg/unicum.gg-mod/pull/71) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
+- [🩹 fix point the profile link at the linked account, not the live nickname](https://github.com/unicum-gg/unicum.gg-mod/pull/69) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
+- [✨ add a link-without-sharing choice and site links to the account link screen](https://github.com/unicum-gg/unicum.gg-mod/pull/67) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
+- [Rework the account link into a one-click session flow](https://github.com/unicum-gg/unicum.gg-mod/pull/66) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
+- [📝 update the hub listings to opt-in](https://github.com/unicum-gg/unicum.gg-mod/pull/64) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
+- [✨ add the sharing opt-in so nothing uploads until the player turns it on](https://github.com/unicum-gg/unicum.gg-mod/pull/62) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
+- [🌐 add the discord russian hub listing](https://github.com/unicum-gg/unicum.gg-mod/pull/61) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (3 days ago)
+- [💬 add a replay-chat disclosure to the account link screen](https://github.com/unicum-gg/unicum.gg-mod/pull/60) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (3 days ago)
+- [♻️ refactor let mods self-register, so adding one touches no seam](https://github.com/unicum-gg/unicum.gg-mod/pull/58) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (3 days ago)
 
 #### ⭐ Recent Stars
 
