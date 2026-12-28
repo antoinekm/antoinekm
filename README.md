@@ -37,7 +37,7 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 👷 Check out what I'm currently working on
 
-- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (1 day ago)
+- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (today)
 - [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters. (1 day ago)
 - [unicum-gg/wot.build](https://github.com/unicum-gg/wot.build) - Builds the World of Tanks mirrors (sources, GUI assets and minimaps) straight from the update CDN, with no game client installed. (2 weeks ago)
 - [antoinekm/paradev-windows](https://github.com/antoinekm/paradev-windows) - Unofficial native Windows x64 build of Paradev Desktop. Patch series rebased on upstream, with automated releases. Not affiliated with, endorsed by, or supported by Superset Inc. (3 weeks ago)
@@ -57,6 +57,8 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 🔨 My recent Pull Requests
 
+- [♻️ refactor split every tools file over 400 lines](https://github.com/unicum-gg/unicum.gg-mod/pull/76) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
+- [🐛 fix ignore repeat continue while a sign-in token is being fetched](https://github.com/unicum-gg/unicum.gg-mod/pull/75) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
 - [🐛 fix say signing in at the login screen, not loading into battle](https://github.com/unicum-gg/unicum.gg-mod/pull/73) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
 - [🐛 fix hold a link&#39;s sign-in token to the request that asked for it](https://github.com/unicum-gg/unicum.gg-mod/pull/71) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
 - [🩹 fix point the profile link at the linked account, not the live nickname](https://github.com/unicum-gg/unicum.gg-mod/pull/69) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
@@ -65,8 +67,6 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 - [📝 update the hub listings to opt-in](https://github.com/unicum-gg/unicum.gg-mod/pull/64) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
 - [✨ add the sharing opt-in so nothing uploads until the player turns it on](https://github.com/unicum-gg/unicum.gg-mod/pull/62) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
 - [🌐 add the discord russian hub listing](https://github.com/unicum-gg/unicum.gg-mod/pull/61) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (3 days ago)
-- [💬 add a replay-chat disclosure to the account link screen](https://github.com/unicum-gg/unicum.gg-mod/pull/60) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (3 days ago)
-- [♻️ refactor let mods self-register, so adding one touches no seam](https://github.com/unicum-gg/unicum.gg-mod/pull/58) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (3 days ago)
 
 #### ⭐ Recent Stars
 
