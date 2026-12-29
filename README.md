@@ -28,8 +28,8 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 <p align="center">
     <a href="https://wakatime.com/@antoinekm">
         <img width="60%" src="https://github-readme-streak-stats-eight.vercel.app/?user=AntoineKM&theme=highcontrast&hide_border=true&background=0d1117&ring=ff4757&fire=ff6b81&currStreakLabel=ff6b81&currStreakNum=59c9e8" alt="Antoine's github streak stats" />
-        <img width="60%" src="https://github-readme-stats.vercel.app/api?username=antoinekm&show_icons=true&title_color=ff6b81&icon_color=59c9e8&bg_color=0d1117&text_color=ff4757&hide_border=true&hide=stars&cache_seconds=7200" alt="Antoine's github stats" />
-        <img width="60%" src="https://github-readme-stats.vercel.app/api/wakatime?username=antoinekm&layout=compact&title_color=ff6b81&bg_color=0d1117&text_color=ff4757&hide_border=true&hide_title=true" alt="Antoine's wakatime stats" />
+        <img width="60%" src="https://github-readme-stats-fast.vercel.app/api?username=antoinekm&show_icons=true&title_color=ff6b81&icon_color=59c9e8&bg_color=0d1117&text_color=ff4757&hide_border=true&hide=stars&cache_seconds=7200" alt="Antoine's github stats" />
+        <img width="60%" src="https://github-readme-stats-fast.vercel.app/api/wakatime?username=antoinekm&layout=compact&title_color=ff6b81&bg_color=0d1117&text_color=ff4757&hide_border=true&hide_title=true" alt="Antoine's wakatime stats" />
     </a>
 </p>
 
@@ -37,7 +37,7 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 👷 Check out what I'm currently working on
 
-- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (1 day ago)
+- [unicum-gg/unicum.gg](https://github.com/unicum-gg/unicum.gg) - World of Tanks stats tracker. Player profiles, clan pages, WN7/WN8/WNX ratings and clan history across EU, NA, ASIA and CN. (today)
 - [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) - World of Tanks client mod for unicum.gg. Language flags on Stronghold clan and player rosters. (1 day ago)
 - [unicum-gg/wot.build](https://github.com/unicum-gg/wot.build) - Builds the World of Tanks mirrors (sources, GUI assets and minimaps) straight from the update CDN, with no game client installed. (2 weeks ago)
 - [antoinekm/paradev-windows](https://github.com/antoinekm/paradev-windows) - Unofficial native Windows x64 build of Paradev Desktop. Patch series rebased on upstream, with automated releases. Not affiliated with, endorsed by, or supported by Superset Inc. (3 weeks ago)
@@ -57,6 +57,8 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 
 #### 🔨 My recent Pull Requests
 
+- [Fix an account switch mid-sign-in saving under the wrong account](https://github.com/unicum-gg/unicum.gg-mod/pull/88) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
+- [Remove the in-game Support button and its donation prompts](https://github.com/unicum-gg/unicum.gg-mod/pull/87) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (today)
 - [🐛 fix a timed-out sign-in cancelling the retry when linking an account](https://github.com/unicum-gg/unicum.gg-mod/pull/85) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
 - [🔨 remove the Game Center login prototype](https://github.com/unicum-gg/unicum.gg-mod/pull/84) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
 - [Smoother account-link flow, and a developer-only unlink button](https://github.com/unicum-gg/unicum.gg-mod/pull/82) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
@@ -65,8 +67,6 @@ I'm Antoine Kingue, **Full Stack Developer** and **Amateur Designer**.
 - [👷 fix make the hub-page drift check advisory, not a build gate](https://github.com/unicum-gg/unicum.gg-mod/pull/78) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
 - [🔨 improve name each changelog line&#39;s mod and filter each hub page to it](https://github.com/unicum-gg/unicum.gg-mod/pull/77) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
 - [♻️ refactor split every tools file over 400 lines](https://github.com/unicum-gg/unicum.gg-mod/pull/76) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
-- [🐛 fix ignore repeat continue while a sign-in token is being fetched](https://github.com/unicum-gg/unicum.gg-mod/pull/75) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (1 day ago)
-- [🐛 fix say signing in at the login screen, not loading into battle](https://github.com/unicum-gg/unicum.gg-mod/pull/73) on [unicum-gg/unicum.gg-mod](https://github.com/unicum-gg/unicum.gg-mod) (2 days ago)
 
 #### ⭐ Recent Stars
 
